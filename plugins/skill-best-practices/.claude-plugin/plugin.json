@@ -1,0 +1,6 @@
+{
+  "name": "skill-best-practices",
+  "version": "1.0.0",
+  "description": "Guides you in writing and reviewing Claude skills using best practices",
+  "author": { "name": "Ignatiuz IT" }
+}
