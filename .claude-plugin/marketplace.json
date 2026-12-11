@@ -1,0 +1,11 @@
+{
+  "name": "ignatiuz-test",
+  "owner": { "name": "Ignatiuz IT" },
+  "plugins": [
+    {
+      "name": "skill-best-practices",
+      "source": "./plugins/skill-best-practices",
+      "description": "Guides you in writing and reviewing Claude skills using best practices"
+    }
+  ]
+}
